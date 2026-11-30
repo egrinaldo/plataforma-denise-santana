@@ -17,7 +17,7 @@
 - **Não há fotografia original em alta resolução, sem texto sobreposto.** Todas as imagens são artes ou prints.
 
 ## 2. Fatos verificados (fontes públicas)
-- YouTube @prof.denise_santana: +13 anos no ensino superior; pós-doutorado em Enfermagem (UFSC); doutorado em Enfermagem (UFBA) com estágio doutoral na UTAD (Portugal); mestrado em Enfermagem (UFBA); especialização em Neonatologia (residência multiprofissional UNEB); autora de livros na área da saúde; pesquisa em saúde da criança, neonatologia e vulnerabilidade infantil; líder do grupo NUPEIS (UNEB).
+- YouTube @prof.denise_santana: +13 anos no ensino superior; pós-doutorado em Enfermagem (UFSC); doutorado em Enfermagem (UFBA) com estágio doutoral na UTAD (Portugal); mestrado em Enfermagem (UFBA); especialização em Neonatologia (residência multiprofissional UNEB); autora de livros na área da saúde; pesquisa em saúde da criança, neonatologia e vulnerabilidade infantil; vice-líder do grupo NUPEIS (UNEB) — corrigido pelo usuário em 30/11; o YouTube diz "líder".
 - Material da UNEB (Saber Aberto) identifica "Profª Drª Denise Santana Silva dos Santos" no Laboratório de Enfermagem, componente Enfermagem na Atenção à Criança e ao Adolescente Hospitalizado.
 - Hotmart (ambos com autoria "Profª Drª Denise Santana" — titularidade confirmada):
   - "Como elaborar artigo científico" — curso em vídeo; página fala em 4 videoaulas e lista 6 tópicos; preço não exibido.
@@ -130,3 +130,6 @@
 
 ### Inscrição da Masterclass
 - Botões "Fazer minha inscrição" e "Inscrever-me" levam ao Google Forms (link fornecido pelo usuário em 30/11).
+
+### Correção de informação
+- NUPEIS: a Denise é **vice-líder** (informado pelo usuário). Atualizado na home (credenciais, Sobre, trajetória) e na Jornada (facilitadora). Texto da mentoria: "no mestrado".

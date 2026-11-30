@@ -40,7 +40,7 @@ export const jornada = {
     "Pós-doutorado em Enfermagem pela UFSC",
     "Doutorado e mestrado em Enfermagem pela UFBA, com estágio doutoral na UTAD (Portugal)",
     "+13 anos de experiência no ensino superior",
-    "Professora de Enfermagem da UNEB e líder do grupo de pesquisa NUPEIS",
+    "Professora de Enfermagem da UNEB e vice-líder do grupo de pesquisa NUPEIS",
   ],
   cta: "Fazer minha inscrição",
   // Inscrição: formulário do Google Forms (até o checkout próprio, Etapa 6).

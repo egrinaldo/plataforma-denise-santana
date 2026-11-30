@@ -15,14 +15,14 @@ export const credenciais = [
   { valor: "+13 anos", rotulo: "de experiência no ensino superior" },
   { valor: "Pós-doutorado", rotulo: "em Enfermagem pela UFSC" },
   { valor: "Doutorado", rotulo: "em Enfermagem pela UFBA, com estágio na UTAD (Portugal)" },
-  { valor: "NUPEIS", rotulo: "líder do grupo de pesquisa na UNEB" },
+  { valor: "NUPEIS", rotulo: "vice-líder do grupo de pesquisa na UNEB" },
 ];
 
 export const sobre = {
   titulo: "Quem é a Prof.ª Dr.ª Denise Santana",
   paragrafos: [
     "Enfermeira, professora e pesquisadora, Denise Santana dedica sua carreira à formação de estudantes de graduação e pós-graduação na área da saúde.",
-    "Na UNEB, atua no ensino de Enfermagem na atenção à criança e ao adolescente hospitalizado e lidera o grupo de pesquisa NUPEIS. É autora de livros na área da saúde e mentora de estudantes que desejam ingressar e se destacar no mestrado.",
+    "Na UNEB, atua no ensino de Enfermagem na atenção à criança e ao adolescente hospitalizado e é vice-líder do grupo de pesquisa NUPEIS. É autora de livros na área da saúde e mentora de estudantes que desejam ingressar e se destacar no mestrado.",
   ],
   areasPesquisa: ["Saúde da criança", "Neonatologia", "Vulnerabilidade infantil"],
 };
@@ -40,7 +40,7 @@ export const trajetoria = [
   },
   { titulo: "Pós-doutorado em Enfermagem", instituicao: "UFSC" },
   {
-    titulo: "Professora de Enfermagem e líder do NUPEIS",
+    titulo: "Professora de Enfermagem e vice-líder do NUPEIS",
     instituicao: "Universidade do Estado da Bahia · UNEB",
   },
 ];
