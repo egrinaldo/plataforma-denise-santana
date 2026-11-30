@@ -21,7 +21,7 @@ export const credenciais = [
 export const sobre = {
   titulo: "Quem é a Prof.ª Dr.ª Denise Santana",
   paragrafos: [
-    "Enfermeira, professora e pesquisadora, Denise Santana dedica sua carreira à formação de estudantes de graduação e pós-graduação na área da saúde.",
+    "Enfermeira, professora e pesquisadora, Denise Santana dedica sua carreira à formação de estudantes de graduação e mestrado na área da saúde.",
     "Na UNEB, atua no ensino de Enfermagem na atenção à criança e ao adolescente hospitalizado e é vice-líder do grupo de pesquisa NUPEIS. É autora de livros na área da saúde e mentora de estudantes que desejam ingressar e se destacar no mestrado.",
   ],
   areasPesquisa: ["Saúde da criança", "Neonatologia", "Vulnerabilidade infantil"],
