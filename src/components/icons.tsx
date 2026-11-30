@@ -1,0 +1,32 @@
+import {
+  Baby,
+  Calendar,
+  Clock,
+  GraduationCap,
+  Music2,
+  PenLine,
+  Play,
+  Camera,
+  Target,
+  TrendingUp,
+  Trophy,
+  Users,
+  Video,
+  type LucideIcon,
+} from "lucide-react";
+
+export const icones: Record<string, LucideIcon> = {
+  baby: Baby,
+  calendar: Calendar,
+  clock: Clock,
+  graduation: GraduationCap,
+  pen: PenLine,
+  target: Target,
+  trend: TrendingUp,
+  trophy: Trophy,
+  users: Users,
+  video: Video,
+  youtube: Play,
+  instagram: Camera,
+  tiktok: Music2,
+};

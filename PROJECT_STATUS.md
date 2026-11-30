@@ -1,6 +1,7 @@
 # PROJECT_STATUS — Plataforma Prof.ª Dr.ª Denise Santana
 
-**Etapa atual:** 2 — Preparação do ambiente e estrutura (código pronto; aguardando execução local no Windows para validar localhost:3000)
+**Etapa atual:** 3 — Identidade visual e página inicial ✅ concluída (aguardando validação e autorização para a Etapa 4)
+**Etapa 2:** ✅ concluída
 **Etapa 1:** ✅ concluída e aprovada (paleta/tipografia aprovadas; D-08 rejeitada — ordem original das etapas mantida)
 **Última atualização:** 30/11/2026
 
@@ -68,4 +69,15 @@
 - Imagens otimizadas (WebP): `denise-jaleco-circular` (provisória, topo do cabelo cortado), `denise-vestido-verde` (recorte limpo da arte da Masterclass), `arte-masterclass-mestrado-2027`.
 - Página `/` provisória de verificação (paleta, tipografia, botões, imagens).
 - Testes executados (ambiente Linux de validação): `typecheck` ✅, `lint` ✅, `build` ✅ (rotas estáticas geradas sem erro).
-- Pendente: `npm install`, `git init` e `npm run dev` no Windows (Node/Git do Windows não acessíveis pelo assistente).
+- Windows (Node v26.13.1): `npm install` ✅ (0 vulnerabilidades), `npm run dev` ✅ em http://localhost:3000. Verificado no navegador: desktop e mobile (375 px) renderizam corretamente, 0 erros no console.
+- Pendente: primeiro commit do Git (falta configurar nome/e-mail do Git). Aviso inofensivo: ESLint 9 marcado como "não suportado" pelo npm; avaliar atualização na Etapa 8.
+
+## Etapa 3 — registro
+- Home completa: cabeçalho fixo com menu móvel, hero (foto em arco + assinatura), faixa de credenciais, Sobre + linha do tempo da trajetória, especialidades (4), Masterclass Mestrado 2027 em destaque, infoprodutos (2), depoimentos (oculta sem conteúdo autorizado), lives/redes/contato, rodapé.
+- Conteúdo centralizado em `src/content/home.ts`, só com fatos verificados; itens marcados `PENDENTE` no código.
+- SEO: metadados pt-BR, Open Graph, JSON-LD (Person) com dados verificados; `noindex` mantido. Acessibilidade: link "pular para o conteúdo", aria-labels, foco visível.
+- CTAs provisórios: Masterclass → Instagram (link na bio); produtos → páginas atuais da Hotmart (até a Etapa 6).
+- Testes (ambiente de validação): `typecheck` ✅, `lint` ✅, `build` ✅.
+- Verificação em http://localhost:3000 (Windows): desktop e mobile (375 px) ✅, menu móvel e âncoras ✅, imagens carregadas ✅, sem rolagem horizontal ✅, sem erros novos no console.
+- Correções após revisão visual: menu completo só a partir de 1024 px (evita quebra do nome); botões dos produtos alinhados.
+- Pendências desta etapa: fotos originais (a foto de jaleco segue provisória); ano da Masterclass; preços; depoimentos autorizados; e-mail/WhatsApp de contato (hoje o contato é pelo Instagram).

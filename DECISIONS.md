@@ -20,3 +20,6 @@ Status: **P** = proposta · **A** = aprovada · **R** = rejeitada
 | D-14 | Fontes via `next/font` (auto-hospedadas): Playfair Display, Inter, Great Vibes | A | Sem requisição externa, sem layout shift |
 | D-15 | `referencia/` e `mentora/` fora do Git (`.gitignore`); só cópias WebP em `public/images` | A | Preservar originais e manter o repositório leve |
 | D-16 | `robots: noindex` até a Etapa 9 | A | Evitar indexação de versão incompleta |
+| D-17 | Conteúdo da home em `src/content/home.ts`; seções em `src/components/sections/` | A | Textos editáveis sem mexer no layout; base para o admin (Etapa 5) |
+| D-18 | CTAs provisórios: Masterclass → Instagram; produtos → Hotmart, até o checkout próprio (Etapa 6) | A | Não há checkout nem preços confirmados ainda |
+| D-19 | Seção de depoimentos renderiza só com depoimentos autorizados; vazia = oculta em produção | A | Regra do briefing: não publicar depoimentos fictícios |
