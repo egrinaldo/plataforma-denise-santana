@@ -43,7 +43,8 @@ export const jornada = {
     "Professora de Enfermagem da UNEB e líder do grupo de pesquisa NUPEIS",
   ],
   cta: "Fazer minha inscrição",
-  // Inscrição atual: link na bio do Instagram (até o checkout próprio, Etapa 6).
-  ctaHref: "https://www.instagram.com/prof.denise_santana",
-  ctaNota: "Inscrições pelo link na bio do Instagram @prof.denise_santana",
+  // Inscrição: formulário do Google Forms (até o checkout próprio, Etapa 6).
+  ctaHref:
+    "https://docs.google.com/forms/d/e/1FAIpQLSc9BXne_KEABkOCfykE9b7MsphsmppGVblwNxKFMRQAaO_IQQ/viewform",
+  ctaNota: "A inscrição é feita por um formulário on-line (Google Forms).",
 };

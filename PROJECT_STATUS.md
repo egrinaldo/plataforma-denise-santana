@@ -127,3 +127,6 @@
 - Selo "O mestrado começa com uma decisão!": anel de neon dourado (`.neon-anel-dourado`).
 - Cartão "facilitadora": neon verde (`.neon-verde`).
 - Cores só da paleta (dourado-400/500/700, esmeralda-600, sálvia-300/500); efeitos param com "reduzir movimento".
+
+### Inscrição da Masterclass
+- Botões "Fazer minha inscrição" e "Inscrever-me" levam ao Google Forms (link fornecido pelo usuário em 30/11).
