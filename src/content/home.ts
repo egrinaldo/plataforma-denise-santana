@@ -22,7 +22,7 @@ export const sobre = {
   titulo: "Quem é a Prof.ª Dr.ª Denise Santana",
   paragrafos: [
     "Enfermeira, professora e pesquisadora, Denise Santana dedica sua carreira à formação de estudantes de graduação e pós-graduação na área da saúde.",
-    "Na UNEB, atua no ensino de Enfermagem na atenção à criança e ao adolescente hospitalizado e lidera o grupo de pesquisa NUPEIS. É autora de livros na área da saúde e mentora de estudantes que desejam ingressar e se destacar na pós-graduação.",
+    "Na UNEB, atua no ensino de Enfermagem na atenção à criança e ao adolescente hospitalizado e lidera o grupo de pesquisa NUPEIS. É autora de livros na área da saúde e mentora de estudantes que desejam ingressar e se destacar no mestrado.",
   ],
   areasPesquisa: ["Saúde da criança", "Neonatologia", "Vulnerabilidade infantil"],
 };
