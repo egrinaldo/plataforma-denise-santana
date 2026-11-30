@@ -120,3 +120,10 @@
 - `devIndicators: false`: removido o ícone "N" do Next.js no ambiente local.
 - Peças de divulgação (quadro de design no Claude): post do feed 1080×1350, Story/Status 1080×1920, imagem para WhatsApp 1080×1080.
 - Pendência: a Denise já usa um logotipo próprio (monograma "D", visto na miniatura do vídeo). Se ela preferir o original, enviar o arquivo para substituir.
+
+### Jornada Acadêmica — efeitos neon (solicitado pelo usuário)
+- Selo "Masterclass": neon sutil dourado + verde (`.neon-misto`).
+- Botões "Fazer minha inscrição": neon dourado com brilho/glitter (`.btn-glitter`).
+- Selo "O mestrado começa com uma decisão!": anel de neon dourado (`.neon-anel-dourado`).
+- Cartão "facilitadora": neon verde (`.neon-verde`).
+- Cores só da paleta (dourado-400/500/700, esmeralda-600, sálvia-300/500); efeitos param com "reduzir movimento".

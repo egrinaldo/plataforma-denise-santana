@@ -153,3 +153,72 @@
 @media (prefers-reduced-motion: reduce) {
   .btn-neon { animation: none; box-shadow: 0 0 0 1px rgb(227 194 122 / 0.7), 0 0 18px 3px rgb(212 170 82 / 0.5); }
 }
+
+/* ===== Neons da página Jornada Acadêmica — só cores da paleta =====
+   dourado-400 #e3c27a · dourado-500 #d4aa52 · dourado-700 #8a6a26
+   esmeralda-600 #286451 · salvia-300 #8eb69b                        */
+
+/* Selo "Masterclass": neon sutil dourado + verde */
+@keyframes neon-misto {
+  0%, 100% { box-shadow: 0 0 0 1px rgb(212 170 82 / 0.55), 0 0 10px 1px rgb(212 170 82 / 0.35), 0 0 22px 4px rgb(40 100 81 / 0.25); }
+  50%      { box-shadow: 0 0 0 1px rgb(142 182 155 / 0.7), 0 0 12px 2px rgb(40 100 81 / 0.4), 0 0 24px 6px rgb(212 170 82 / 0.22); }
+}
+.neon-misto { animation: neon-misto 4s ease-in-out infinite; }
+
+/* Botão "Fazer minha inscrição": neon dourado com brilho (glitter) */
+@keyframes glitter-brilho { 0% { transform: translateX(-130%) skewX(-18deg); } 55%, 100% { transform: translateX(230%) skewX(-18deg); } }
+@keyframes glitter-pontos { 0%, 100% { opacity: 0.35; background-position: 0 0, 9px 7px, 4px 13px; } 50% { opacity: 0.75; background-position: 6px 4px, 2px 11px, 12px 3px; } }
+.btn-glitter {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(135deg, #e3c27a 0%, #d4aa52 45%, #b38a3a 75%, #e3c27a 100%);
+  animation: neon-dourado 2.6s ease-in-out infinite;
+}
+.btn-glitter::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle, rgb(255 248 228 / 0.95) 0 1px, transparent 1.6px),
+    radial-gradient(circle, rgb(246 241 231 / 0.8) 0 0.8px, transparent 1.4px),
+    radial-gradient(circle, rgb(227 194 122 / 1) 0 1.2px, transparent 1.8px);
+  background-size: 17px 15px, 23px 19px, 29px 25px;
+  animation: glitter-pontos 1.8s ease-in-out infinite;
+}
+.btn-glitter::after {
+  content: "";
+  position: absolute;
+  inset: -20% auto -20% 0;
+  width: 45%;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgb(255 248 228 / 0.7), transparent);
+  animation: glitter-brilho 3.2s ease-in-out infinite;
+}
+.btn-glitter:hover { filter: brightness(1.06); }
+
+/* Selo "O mestrado começa com uma decisão!": anel de neon dourado */
+@keyframes neon-anel-dourado {
+  0%, 100% { box-shadow: 0 0 0 3px rgb(212 170 82 / 0.9), 0 0 18px 4px rgb(212 170 82 / 0.6), 0 0 40px 10px rgb(227 194 122 / 0.3); }
+  50%      { box-shadow: 0 0 0 3px rgb(227 194 122 / 1), 0 0 26px 7px rgb(212 170 82 / 0.75), 0 0 56px 16px rgb(227 194 122 / 0.38); }
+}
+.neon-anel-dourado { animation: neon-anel-dourado 2.8s ease-in-out infinite; }
+
+/* Cartão "facilitadora": neon verde */
+@keyframes neon-verde {
+  0%, 100% { box-shadow: 0 0 0 1px rgb(142 182 155 / 0.75), 0 0 14px 3px rgb(40 100 81 / 0.7), 0 0 30px 8px rgb(99 139 114 / 0.35); }
+  50%      { box-shadow: 0 0 0 1px rgb(184 200 167 / 0.9), 0 0 20px 5px rgb(40 100 81 / 0.85), 0 0 42px 12px rgb(99 139 114 / 0.45); }
+}
+.neon-verde { animation: neon-verde 3.4s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .neon-misto, .neon-anel-dourado, .neon-verde, .btn-glitter, .btn-glitter::before { animation: none; }
+  .btn-glitter::after { display: none; }
+  .neon-misto { box-shadow: 0 0 0 1px rgb(212 170 82 / 0.6), 0 0 12px 2px rgb(40 100 81 / 0.3); }
+  .neon-anel-dourado { box-shadow: 0 0 0 3px rgb(212 170 82 / 0.9), 0 0 22px 6px rgb(212 170 82 / 0.6); }
+  .neon-verde { box-shadow: 0 0 0 1px rgb(142 182 155 / 0.8), 0 0 18px 4px rgb(40 100 81 / 0.75); }
+  .btn-glitter { box-shadow: 0 0 0 1px rgb(227 194 122 / 0.7), 0 0 18px 3px rgb(212 170 82 / 0.5); }
+}

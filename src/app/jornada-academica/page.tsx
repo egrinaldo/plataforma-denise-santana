@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 const ctaDourado = cn(
   buttonVariants({ size: "cta" }),
-  "bg-dourado-500 text-esmeralda-950 shadow-lg shadow-dourado-700/20 hover:bg-dourado-400",
+  "btn-glitter text-esmeralda-950",
 );
 
 function Divisor({ className }: { className?: string }) {
@@ -38,7 +38,7 @@ export default function JornadaPage() {
         />
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 pt-14 pb-20 md:grid-cols-[1.1fr_0.9fr] md:pt-20">
           <div>
-            <span className="inline-flex items-center gap-3 rounded-full border border-dourado-500 bg-gradient-to-r from-dourado-400/40 to-transparent py-1 pr-5 pl-1">
+            <span className="neon-misto inline-flex items-center gap-3 rounded-full border border-dourado-500 bg-gradient-to-r from-dourado-400/40 to-transparent py-1 pr-5 pl-1">
               <span className="flex size-9 items-center justify-center rounded-full bg-esmeralda-900 text-dourado-500">
                 <GraduationCap className="size-4" aria-hidden />
               </span>
@@ -92,13 +92,13 @@ export default function JornadaPage() {
                 className="aspect-[4/5.4] w-full object-cover object-top"
               />
             </div>
-            <div className="absolute -top-4 -right-3 flex size-32 flex-col items-center justify-center rounded-full border-4 border-creme-100 bg-gradient-to-br from-dourado-400 to-dourado-500 text-center text-esmeralda-950 shadow-xl md:-right-10">
+            <div className="neon-anel-dourado absolute -top-4 -right-3 flex size-32 flex-col items-center justify-center rounded-full border-4 border-creme-100 bg-gradient-to-br from-dourado-400 to-dourado-500 text-center text-esmeralda-950 shadow-xl md:-right-10">
               <GraduationCap className="size-6" aria-hidden />
               <span className="mt-1 text-[0.7rem] font-bold uppercase">{jornada.sloganSelo.linha1}</span>
               <span className="font-script text-base leading-none">{jornada.sloganSelo.script}</span>
               <span className="text-[0.7rem] font-bold uppercase">{jornada.sloganSelo.linha2}</span>
             </div>
-            <div className="absolute -bottom-6 -left-3 rounded-xl bg-esmeralda-900 px-5 py-3 text-creme-100 shadow-xl md:-left-8">
+            <div className="neon-verde absolute -bottom-6 -left-3 rounded-xl bg-esmeralda-900 px-5 py-3 text-creme-100 shadow-xl md:-left-8">
               <span className="block font-script text-lg leading-none text-dourado-400">facilitadora:</span>
               <span className="block font-semibold">Prof.ª Dr.ª Denise Santana</span>
             </div>
