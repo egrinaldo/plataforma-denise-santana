@@ -33,7 +33,7 @@ export function SiteHeader() {
           <span className="mt-1 block font-serif text-xl">Denise Santana</span>
         </Link>
 
-        <nav aria-label="Principal" className="hidden items-center gap-8 lg:flex">
+        <nav aria-label="Principal" className="hidden items-center gap-7 lg:flex">
           {siteConfig.nav.map((item) => (
             <Link
               key={item.href}
@@ -43,8 +43,8 @@ export function SiteHeader() {
               {item.label}
             </Link>
           ))}
-          <Link href="/#mentorias" className={buttonVariants({ size: "lg", className: "rounded-full px-5" })}>
-            Quero minha vaga
+          <Link href="/jornada-academica" className={buttonVariants({ size: "lg", className: "rounded-full px-5" })}>
+            Jornada Mestrado 2027
           </Link>
         </nav>
 
@@ -76,11 +76,11 @@ export function SiteHeader() {
             ))}
           </ul>
           <Link
-            href="/#mentorias"
+            href="/jornada-academica"
             onClick={() => setAberto(false)}
             className={buttonVariants({ size: "cta", className: "mt-4 w-full" })}
           >
-            Quero minha vaga
+            Jornada Mestrado 2027
           </Link>
         </nav>
       )}

@@ -23,3 +23,4 @@ Status: **P** = proposta · **A** = aprovada · **R** = rejeitada
 | D-17 | Conteúdo da home em `src/content/home.ts`; seções em `src/components/sections/` | A | Textos editáveis sem mexer no layout; base para o admin (Etapa 5) |
 | D-18 | CTAs provisórios: Masterclass → Instagram; produtos → Hotmart, até o checkout próprio (Etapa 6) | A | Não há checkout nem preços confirmados ainda |
 | D-19 | Seção de depoimentos renderiza só com depoimentos autorizados; vazia = oculta em produção | A | Regra do briefing: não publicar depoimentos fictícios |
+| D-20 | Jornada Acadêmica, Materiais e Lives como páginas independentes com layout próprio (`LandingHeader`/`LandingFooter`); home só com chamadas | A | Solicitação do usuário (correção da Etapa 3) |

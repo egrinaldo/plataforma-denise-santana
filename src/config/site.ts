@@ -7,8 +7,9 @@ export const siteConfig = {
   nav: [
     { href: "/#sobre", label: "Sobre" },
     { href: "/#servicos", label: "Especialidades" },
-    { href: "/#mentorias", label: "Mentorias" },
-    { href: "/#materiais", label: "Materiais" },
+    { href: "/jornada-academica", label: "Jornada Acadêmica" },
+    { href: "/materiais", label: "Materiais" },
+    { href: "/lives", label: "Lives" },
     { href: "/#contato", label: "Contato" },
   ],
   social: {

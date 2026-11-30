@@ -1,3 +1,5 @@
+import { SiteFooter } from "@/components/layout/site-footer";
+import { SiteHeader } from "@/components/layout/site-header";
 import { Credenciais } from "@/components/sections/credenciais";
 import { Depoimentos } from "@/components/sections/depoimentos";
 import { Hero } from "@/components/sections/hero";
@@ -27,6 +29,8 @@ const jsonLd = {
 
 export default function Home() {
   return (
+    <>
+    <SiteHeader />
     <main className="flex-1">
       <script
         type="application/ld+json"
@@ -41,5 +45,7 @@ export default function Home() {
       <Depoimentos />
       <Redes />
     </main>
+    <SiteFooter />
+    </>
   );
 }

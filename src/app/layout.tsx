@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import { Great_Vibes, Inter, Playfair_Display } from "next/font/google";
-import { SiteFooter } from "@/components/layout/site-footer";
-import { SiteHeader } from "@/components/layout/site-header";
 import { siteConfig } from "@/config/site";
 import "./globals.css";
 
@@ -42,9 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <a href="#conteudo" className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:rounded-full focus:bg-dourado-500 focus:px-4 focus:py-2 focus:text-esmeralda-950">
           Pular para o conteúdo
         </a>
-        <SiteHeader />
         <div id="conteudo" className="flex flex-1 flex-col">{children}</div>
-        <SiteFooter />
       </body>
     </html>
   );

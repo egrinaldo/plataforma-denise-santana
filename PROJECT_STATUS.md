@@ -1,6 +1,6 @@
 # PROJECT_STATUS — Plataforma Prof.ª Dr.ª Denise Santana
 
-**Etapa atual:** 3 — Identidade visual e página inicial ✅ concluída (aguardando validação e autorização para a Etapa 4)
+**Etapa atual:** 3 — Identidade visual e página inicial ✅ concluída, com correção solicitada aplicada (aguardando validação e autorização para a Etapa 4)
 **Etapa 2:** ✅ concluída
 **Etapa 1:** ✅ concluída e aprovada (paleta/tipografia aprovadas; D-08 rejeitada — ordem original das etapas mantida)
 **Última atualização:** 30/11/2026
@@ -81,3 +81,14 @@
 - Verificação em http://localhost:3000 (Windows): desktop e mobile (375 px) ✅, menu móvel e âncoras ✅, imagens carregadas ✅, sem rolagem horizontal ✅, sem erros novos no console.
 - Correções após revisão visual: menu completo só a partir de 1024 px (evita quebra do nome); botões dos produtos alinhados.
 - Pendências desta etapa: fotos originais (a foto de jaleco segue provisória); ano da Masterclass; preços; depoimentos autorizados; e-mail/WhatsApp de contato (hoje o contato é pelo Instagram).
+
+### Correção da Etapa 3 (solicitada pelo usuário)
+- Jornada Acadêmica, Materiais e Ciclo de lives viraram páginas independentes, cada uma com layout próprio (cabeçalho/rodapé próprios):
+  - `/jornada-academica` — visual claro inspirado na arte oficial (creme, verde, dourado): hero com selo, pilares, para quem é, facilitadora, CTA final.
+  - `/materiais` — catálogo com filtro por categoria, conteúdo completo de cada produto, compra pela Hotmart.
+  - `/lives` — visual escuro "ao vivo": horário, onde assistir (YouTube/Instagram), como participar, ponte para a Masterclass.
+- Home passou a ter só chamadas curtas para essas páginas; menu principal atualizado.
+- Conteúdo separado em `src/content/jornada.ts`, `materiais.ts`, `lives.ts`.
+- Testes: typecheck ✅, lint ✅, build ✅ (5 rotas estáticas). Verificação em localhost:3000: desktop e mobile ✅, filtro do catálogo ✅, sem rolagem horizontal ✅.
+- Observação: a página de materiais antecipa parte da Etapa 4 (catálogo/categorias). Continuam para a Etapa 4: páginas individuais de produto, compra própria, contato e páginas legais.
+- Pendências novas: datas e temas das lives.
