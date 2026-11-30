@@ -15,7 +15,16 @@ export type Produto = {
   conteudo: string[];
   publico: string;
   href: string;
+  destaques: string[];
+  video?: Video;
 };
+
+export type Video = { id: string; titulo: string };
+
+// Vídeos do canal @prof.denise_santana (titularidade conferida via oEmbed do YouTube).
+export const videos: Video[] = [
+  { id: "oXEhQQcyjaY", titulo: "Curso como elaborar artigo científico" },
+];
 
 export const produtos: Produto[] = [
   {
@@ -36,6 +45,8 @@ export const produtos: Produto[] = [
     ],
     publico: "Estudantes e profissionais que querem desenvolver a escrita científica.",
     href: "https://hotmart.com/pt-br/marketplace/produtos/como-elaborar-artigo-cientifico/T90096807T",
+    destaques: ["Videoaulas", "6 tópicos", "Assista onde quiser"],
+    video: { id: "oXEhQQcyjaY", titulo: "Curso como elaborar artigo científico" },
   },
   {
     slug: "guia-pratico-puncao-venosa-em-criancas",
@@ -53,5 +64,6 @@ export const produtos: Produto[] = [
     ],
     publico: "Profissionais e estudantes de saúde que realizam punção venosa em crianças.",
     href: "https://hotmart.com/pt-br/marketplace/produtos/guia-pratico-puncao-venosa-em-criancas/F92790375C",
+    destaques: ["E-book", "Passo a passo", "Leitura rápida"],
   },
 ];

@@ -24,3 +24,6 @@ Status: **P** = proposta · **A** = aprovada · **R** = rejeitada
 | D-18 | CTAs provisórios: Masterclass → Instagram; produtos → Hotmart, até o checkout próprio (Etapa 6) | A | Não há checkout nem preços confirmados ainda |
 | D-19 | Seção de depoimentos renderiza só com depoimentos autorizados; vazia = oculta em produção | A | Regra do briefing: não publicar depoimentos fictícios |
 | D-20 | Jornada Acadêmica, Materiais e Lives como páginas independentes com layout próprio (`LandingHeader`/`LandingFooter`); home só com chamadas | A | Solicitação do usuário (correção da Etapa 3) |
+| D-21 | Vídeos do YouTube via player leve (miniatura + iframe youtube-nocookie ao clicar) | A | Desempenho e privacidade (sem cookies de terceiros antes da interação) |
+| D-22 | Capas dos materiais desenhadas em componentes (CSS) até haver capas oficiais | A | Nitidez em qualquer tela; troca simples por imagem depois |
+| D-23 | Repositório público `egrinaldo/plataforma-denise-santana`, branch `main` | A | Autorizado pelo usuário; nenhum segredo versionado |

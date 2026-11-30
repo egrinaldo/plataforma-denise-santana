@@ -3,6 +3,8 @@
 Site de mentorias e infoprodutos — Next.js 16, TypeScript, Tailwind CSS 4, shadcn/ui.
 Integrações futuras: Mercado Pago (Etapa 6), Supabase (Etapa 7), Vercel (Etapa 9).
 
+Repositório: https://github.com/egrinaldo/plataforma-denise-santana (público)
+
 Andamento: `PROJECT_STATUS.md` · Decisões: `DECISIONS.md`
 
 ## Requisitos (Windows)

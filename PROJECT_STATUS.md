@@ -92,3 +92,17 @@
 - Testes: typecheck ✅, lint ✅, build ✅ (5 rotas estáticas). Verificação em localhost:3000: desktop e mobile ✅, filtro do catálogo ✅, sem rolagem horizontal ✅.
 - Observação: a página de materiais antecipa parte da Etapa 4 (catálogo/categorias). Continuam para a Etapa 4: páginas individuais de produto, compra própria, contato e páginas legais.
 - Pendências novas: datas e temas das lives.
+
+### Correção da Etapa 3 — página /materiais modernizada (solicitada pelo usuário)
+- Hero escuro com vídeo em destaque ("Assista grátis": Curso como elaborar artigo científico — vídeo do canal @prof.denise_santana, titularidade conferida via oEmbed).
+- Capas desenhadas em código: pôster do curso com foto da Denise e capa 3D do e-book (`src/components/materiais/capas.tsx`).
+- Cartões com botão "Assistir apresentação" (troca a capa pelo vídeo), filtro fixo no topo e rolável no celular, seção "Conteúdos em vídeo" e ponte para a Masterclass.
+- Player leve (`youtube-player.tsx`): carrega o YouTube (domínio youtube-nocookie) só após o clique — desempenho e LGPD.
+- `next.config.ts`: liberadas miniaturas de `i.ytimg.com`.
+- Testes: typecheck ✅, lint ✅, build ✅; localhost: vídeo abre ao clicar ✅, filtro ✅, mobile sem rolagem horizontal ✅.
+- Pendências novas: arquivo do logotipo (monograma "D" visto na miniatura do vídeo); capas oficiais (se existirem); outros vídeos a destacar; vídeo de apresentação do e-book.
+
+## Publicação (autorizada pelo usuário em 30/11, antecipando parte da Etapa 9)
+- Repositório público criado: https://github.com/egrinaldo/plataforma-denise-santana (vazio; primeiro envio feito pelo Windows do usuário).
+- Conferido antes do envio: `.env.local`, `referencia/`, `mentora/`, `node_modules`, `.next` fora do Git.
+- Próximo: importar o repositório na Vercel. Atenção: plano Hobby é só para uso não comercial; vendas exigem plano Pro.
