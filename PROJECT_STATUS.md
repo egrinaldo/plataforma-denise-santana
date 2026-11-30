@@ -105,4 +105,18 @@
 ## Publicação (autorizada pelo usuário em 30/11, antecipando parte da Etapa 9)
 - Repositório público criado: https://github.com/egrinaldo/plataforma-denise-santana (vazio; primeiro envio feito pelo Windows do usuário).
 - Conferido antes do envio: `.env.local`, `referencia/`, `mentora/`, `node_modules`, `.next` fora do Git.
-- Próximo: importar o repositório na Vercel. Atenção: plano Hobby é só para uso não comercial; vendas exigem plano Pro.
+- Vercel: projeto `plataforma-denise-santana` (plano Hobby) publicado em https://plataforma-denise-santana.vercel.app — deploy automático a cada push no `main`. Atenção: Hobby é só para uso não comercial; vendas exigem plano Pro.
+
+### Correção da home no celular (solicitada pelo usuário)
+- Marca d'água "DENISE SANTANA" dimensionada para caber na tela (oculta no celular).
+- Celular: a foto passou a ser o fundo do topo do hero, com o texto sobre ela (antes ficava abaixo do texto, fora da primeira tela).
+- Tablet: cartão com o nome não ultrapassa mais a borda.
+- Botões da Jornada com brilho dourado pulsante (`.btn-neon`, respeita "reduzir movimento") e texto corrigido para "Conhecer a Jornada Acadêmica" (hero, destaque da mentoria e cabeçalho).
+- Testes: lint ✅, typecheck ✅, build ✅; capturas em 375, 820 e 1280 px ✅.
+
+### Logotipo e divulgação (solicitado pelo usuário)
+- Logotipo criado (arco + monograma "DS" em Playfair Display, verde/dourado/creme): `public/logo/logo-simbolo.svg`, `logo-horizontal.svg` (fundo claro), `logo-horizontal-claro.svg` (fundo escuro).
+- Ícone do site trocado (antes: Next.js): `src/app/icon.svg`, `favicon.ico` (16/32/48), `apple-icon.png` (180). Símbolo aplicado nos cabeçalhos e rodapés.
+- `devIndicators: false`: removido o ícone "N" do Next.js no ambiente local.
+- Peças de divulgação (quadro de design no Claude): post do feed 1080×1350, Story/Status 1080×1920, imagem para WhatsApp 1080×1080.
+- Pendência: a Denise já usa um logotipo próprio (monograma "D", visto na miniatura do vídeo). Se ela preferir o original, enviar o arquivo para substituir.

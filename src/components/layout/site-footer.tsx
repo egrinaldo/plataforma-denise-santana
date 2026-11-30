@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LogoSimbolo } from "@/components/logo";
 import { SocialLinks } from "@/components/social-links";
 import { siteConfig } from "@/config/site";
 
@@ -7,8 +8,13 @@ export function SiteFooter() {
     <footer className="dark border-t border-border bg-esmeralda-950 text-foreground">
       <div className="mx-auto grid max-w-6xl gap-10 px-6 py-14 md:grid-cols-[1.5fr_1fr_1fr]">
         <div>
-          <p className="text-[0.65rem] tracking-[0.35em] text-dourado-500 uppercase">Prof.ª Dr.ª</p>
-          <p className="mt-1 font-serif text-2xl">Denise Santana</p>
+          <div className="flex items-center gap-4">
+            <LogoSimbolo className="h-14" />
+            <div>
+              <p className="text-[0.65rem] tracking-[0.35em] text-dourado-500 uppercase">Prof.ª Dr.ª</p>
+              <p className="mt-1 font-serif text-2xl">Denise Santana</p>
+            </div>
+          </div>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
             Enfermeira, professora e pesquisadora. Mentoria acadêmica para estudantes e profissionais da saúde.
           </p>

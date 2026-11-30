@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
+import { LogoSimbolo } from "@/components/logo";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -20,7 +21,7 @@ export function LandingHeader({ marca, cta, tema = "claro" }: Props) {
       )}
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-6">
-        <div className="flex items-center gap-4">
+        <div className="flex min-w-0 items-center gap-3">
           <Link
             href="/"
             aria-label="Voltar ao site da Prof.ª Dr.ª Denise Santana"
@@ -31,7 +32,8 @@ export function LandingHeader({ marca, cta, tema = "claro" }: Props) {
           >
             <ArrowLeft className="size-4" />
           </Link>
-          <div className="leading-tight">{marca}</div>
+          <LogoSimbolo className="hidden h-9 sm:block" />
+          <div className="min-w-0 leading-tight">{marca}</div>
         </div>
         {cta && (
           <a

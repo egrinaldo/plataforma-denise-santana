@@ -138,3 +138,18 @@
     font-family: var(--font-playfair), serif;
   }
 }
+/* Botão com brilho dourado (neon) — CTAs da Jornada Acadêmica */
+@keyframes neon-dourado {
+  0%, 100% { box-shadow: 0 0 0 1px rgb(227 194 122 / 0.55), 0 0 14px 2px rgb(212 170 82 / 0.45), 0 0 34px 6px rgb(212 170 82 / 0.18); }
+  50%      { box-shadow: 0 0 0 1px rgb(227 194 122 / 0.85), 0 0 22px 4px rgb(212 170 82 / 0.65), 0 0 52px 12px rgb(212 170 82 / 0.28); }
+}
+.btn-neon {
+  background-color: var(--color-dourado-500);
+  color: var(--color-esmeralda-950);
+  text-shadow: 0 0 8px rgb(255 240 200 / 0.35);
+  animation: neon-dourado 2.6s ease-in-out infinite;
+}
+.btn-neon:hover { background-color: var(--color-dourado-400); }
+@media (prefers-reduced-motion: reduce) {
+  .btn-neon { animation: none; box-shadow: 0 0 0 1px rgb(227 194 122 / 0.7), 0 0 18px 3px rgb(212 170 82 / 0.5); }
+}

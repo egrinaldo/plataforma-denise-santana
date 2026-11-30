@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
+import { LogoSimbolo } from "@/components/logo";
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 
@@ -26,11 +27,14 @@ export function SiteHeader() {
       )}
     >
       <div className="mx-auto flex h-18 max-w-6xl items-center justify-between px-6">
-        <Link href="/" className="group leading-none" onClick={() => setAberto(false)}>
+        <Link href="/" className="group flex items-center gap-3 leading-none" onClick={() => setAberto(false)}>
+          <LogoSimbolo priority className="ring-0" />
+          <span>
           <span className="block text-[0.65rem] tracking-[0.35em] text-dourado-500 uppercase">
             Prof.ª Dr.ª
           </span>
           <span className="mt-1 block font-serif text-xl">Denise Santana</span>
+          </span>
         </Link>
 
         <nav aria-label="Principal" className="hidden items-center gap-7 lg:flex">
@@ -43,8 +47,8 @@ export function SiteHeader() {
               {item.label}
             </Link>
           ))}
-          <Link href="/jornada-academica" className={buttonVariants({ size: "lg", className: "rounded-full px-5" })}>
-            Jornada Mestrado 2027
+          <Link href="/jornada-academica" className={cn(buttonVariants({ size: "lg" }), "btn-neon rounded-full px-5")}>
+            Jornada Acadêmica
           </Link>
         </nav>
 
@@ -78,9 +82,9 @@ export function SiteHeader() {
           <Link
             href="/jornada-academica"
             onClick={() => setAberto(false)}
-            className={buttonVariants({ size: "cta", className: "mt-4 w-full" })}
+            className={cn(buttonVariants({ size: "cta" }), "btn-neon mt-4 w-full")}
           >
-            Jornada Mestrado 2027
+            Jornada Acadêmica
           </Link>
         </nav>
       )}

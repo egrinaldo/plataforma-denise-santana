@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, GraduationCap } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { jornada } from "@/content/jornada";
+import { cn } from "@/lib/utils";
 
 // Chamada curta na home — a página completa fica em /jornada-academica.
 export function MentoriaDestaque() {
@@ -18,8 +19,8 @@ export function MentoriaDestaque() {
           </h2>
           <p className="mt-3 max-w-xl text-muted-foreground">{jornada.descricao}</p>
         </div>
-        <Link href="/jornada-academica" className={buttonVariants({ size: "cta" })}>
-          Conhecer a Jornada <ArrowRight aria-hidden />
+        <Link href="/jornada-academica" className={cn(buttonVariants({ size: "cta" }), "btn-neon")}>
+          Conhecer a Jornada Acadêmica <ArrowRight aria-hidden />
         </Link>
       </div>
     </section>
